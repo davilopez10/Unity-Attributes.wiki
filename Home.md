@@ -1,10 +1,10 @@
 # Attributes
 Attributes are markers that can be placed above a class, property or function in a script to indicate special behaviour. 
 
-## [ButtonAttribute]
+## [ButtonAttribute(string functionToInvoke)]
 
 
-## [ColorBoxAttribute]
+## [ColorBoxAttribute(float r, float g, float b, float a)]
 
 
 ## [OnlyReadableAttribute]
