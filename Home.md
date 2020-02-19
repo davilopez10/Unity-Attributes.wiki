@@ -11,3 +11,5 @@ Change the color of the GUI variable in the inspector
 Makes the variable read only in the inspector
 
 ## [HeaderBox(string header)]
+
+## [Condition(string nameVarCondition)]
