@@ -10,4 +10,4 @@ Change the color of the GUI variable in the inspector
 ## [OnlyReadableAttribute]
 Makes the variable read only in the inspector
 
-## [HeaderBox("MY HEADER")]
+## [HeaderBox(string header)]
