@@ -11,5 +11,7 @@ Change the color of the GUI variable in the inspector
 Makes the variable read only in the inspector
 
 ## [HeaderBox(string header)]
+Add a header box with a text message in the inspector
 
 ## [Condition(string nameVarCondition)]
+Show/hide a variable evaluating the condition of another bool variable.
